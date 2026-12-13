@@ -1,0 +1,369 @@
+{
+  "createdAt": "2026-12-13T04:19:28.895Z",
+  "codeHash": "a9b6c204729dbd2357cd98fd73c5219cff2b99683d810e27ed392230718e0fa4",
+  "dataHash": "d44cdc04d6cf352ce27d3ebf39486db73a5888a8bd328c074859553ca378bbfb",
+  "files": [
+    {
+      "path": "client/index.html",
+      "sha256": "89bb3d432ba4eda17d33a5e987bb285e3ce8202c9395a38d0f7ec31415d02102"
+    },
+    {
+      "path": "client/src/App.jsx",
+      "sha256": "e2c8cda33ba99b8f1d3844ba2592c68cc77d246e7b332358c5b5bc7f8f96ff13"
+    },
+    {
+      "path": "client/src/Mascot.jsx",
+      "sha256": "0eb363f6ca3fd9a4f98c57482836f52381e483098a504e3a4a2bd44d8d1f66e7"
+    },
+    {
+      "path": "client/src/Picture.jsx",
+      "sha256": "9e984863b62309ee69ee994c691e9bf3b29f2c0804acf5917b3743a99f0f0bf1"
+    },
+    {
+      "path": "client/src/PlaySession.jsx",
+      "sha256": "8bb9ba596aa61c21a8cb6800dbd161274024d234aa8fd62655f4b55abb7699d2"
+    },
+    {
+      "path": "client/src/Shape.jsx",
+      "sha256": "ad3b3da5a1bc501c839d401b3bfa2bbd6c2906b05481a053499222375d3cf036"
+    },
+    {
+      "path": "client/src/api.js",
+      "sha256": "3dc99f08cd875bb4b019e5f3fdea0f7eeb9f77ae4354a5a57f71e09bd57fb77c"
+    },
+    {
+      "path": "client/src/choose.js",
+      "sha256": "712342a567bfde476e8bea8973af25aa459fedd191cb19019362a834db2cabb3"
+    },
+    {
+      "path": "client/src/factory/FactoryLesson.jsx",
+      "sha256": "9d5af7460bc5f42271ac8d135068bc2c4a77b469f76b08079de044744ebfe8bf"
+    },
+    {
+      "path": "client/src/factory/contract.js",
+      "sha256": "1062048394e712ae8d8607f3a4149a6078c816513421c600ec586d0009325c59"
+    },
+    {
+      "path": "client/src/factory/factory.css",
+      "sha256": "a284d7aae06eb3ce0a460783e11a3ae6cfebd3f963ff31602746e7f4a91e45ca"
+    },
+    {
+      "path": "client/src/factory/templates/ChoiceText.jsx",
+      "sha256": "8727d74f6b346dd5f510b08370c1ca93dfa5737df84bf5cfe6a1e8087d0ac5c9"
+    },
+    {
+      "path": "client/src/factory/templates/FormulaRebus.jsx",
+      "sha256": "db9aab4469bd54bf599c35e2b2e6be085379a6f3970c4d0c90a2372592819215"
+    },
+    {
+      "path": "client/src/factory/templates/LetterIntro.jsx",
+      "sha256": "b5ad82196e9a88eaae0c0d93966e5ba356d034aae6b9d483b2ac8beecb1597e3"
+    },
+    {
+      "path": "client/src/factory/templates/MathChoice.jsx",
+      "sha256": "650a76550ffcaefdaca73fef8e6997dd1ed01a43767c1df36cae9612e7921034"
+    },
+    {
+      "path": "client/src/factory/templates/PickPicture.jsx",
+      "sha256": "1537ee5a5c17accf05d1d12dae58d77fc48499375a88b1520f3d4c7043ee3084"
+    },
+    {
+      "path": "client/src/factory/templates/Prize.jsx",
+      "sha256": "1a69a585e496df12485db55107c5b4eec1976b50c73edda16cfec06a79d82c87"
+    },
+    {
+      "path": "client/src/factory/templates/ReadWords.jsx",
+      "sha256": "7c752bbd7ea07b862b884363cf329aa308a3de53bda3c5727f0f831c23348f22"
+    },
+    {
+      "path": "client/src/factory/templates/SoundSwap.jsx",
+      "sha256": "a197555f03983f76cc70c5a7f4541ca2d0fb6ce2eb624765f0a4a4bd49e06a43"
+    },
+    {
+      "path": "client/src/factory/templates/Splash.jsx",
+      "sha256": "1be263955b3a15c5ca3b8d53cce9c6787d299fd7eed6759a6ec13e57d377a656"
+    },
+    {
+      "path": "client/src/factory/templates/Story.jsx",
+      "sha256": "64713d7c51d03036f085f39f6638aa53ddac8c69037e76cf884c9ca717fd033c"
+    },
+    {
+      "path": "client/src/factory/templates/common.jsx",
+      "sha256": "ce1191f6804ab5ba68193b88f136bf9e605594907bd4948b8a861ff9933eeb20"
+    },
+    {
+      "path": "client/src/factory/templates/index.js",
+      "sha256": "ed40e8fc02aba91bef2f5b32978881b1182afb6f0a40c50a0ff8e9e08d89e777"
+    },
+    {
+      "path": "client/src/games/JigsawGame.jsx",
+      "sha256": "ac646d5706024dc0fcb3fb349dc0edda1e34dae7122dcdff8ec78d4d36cb7fa8"
+    },
+    {
+      "path": "client/src/games/LogicGame.jsx",
+      "sha256": "34021e3a0fb68b795174f32e1524f009759cb9ef06e955ac52d33bb0896e21e6"
+    },
+    {
+      "path": "client/src/games/MathGame.jsx",
+      "sha256": "e4ae58b821255a614d723a76ea6c3f87c61ec57b6014ddcfc84089969a19367f"
+    },
+    {
+      "path": "client/src/games/RebusGame.jsx",
+      "sha256": "d77df9b685e3bdcb42855ac667da3f5d0ca695d4d2429bcc2f78b211453eecb7"
+    },
+    {
+      "path": "client/src/i18n.jsx",
+      "sha256": "e2fc15eaf7b556063b06fdb3345c04823da661c52564f49e5f4c1d25080b4c7b"
+    },
+    {
+      "path": "client/src/main.jsx",
+      "sha256": "ac5c01221f50fc9484560e838671876bf9cbcaf17bcd77205b98b30a65311382"
+    },
+    {
+      "path": "client/src/parent/CandyPanel.jsx",
+      "sha256": "59bbe2cae0370ade8db2d0d10caa5492398c97dfbf3f0ace0331788174a972ce"
+    },
+    {
+      "path": "client/src/parent/Dashboard.jsx",
+      "sha256": "6200fac5d67bb0b5f2edc30e7fd40238fab01cbfdf037155b311967b302bcafe"
+    },
+    {
+      "path": "client/src/parent/V2Panel.jsx",
+      "sha256": "469c5c58762a1ebe49939b7baea26e9aed1b699ba15789a0a983cf51cb358dfd"
+    },
+    {
+      "path": "client/src/puzzles/index.js",
+      "sha256": "b9fdb7713e7240c13e7dad3fdaff1df4a3f6b3979066714ab1247d9f04ccd38b"
+    },
+    {
+      "path": "client/src/puzzles/jigsaw.js",
+      "sha256": "cca24f2cc5e1c5337a05aa15148e73d104674325984d53dfafe13670b01dc500"
+    },
+    {
+      "path": "client/src/puzzles/logic.js",
+      "sha256": "72ef4dd31232ce7814451f80adda9f083b612b10b40a9aa12b143f052d4f4ce8"
+    },
+    {
+      "path": "client/src/puzzles/math.js",
+      "sha256": "ad2ff8374f34ed7c43883fac6e0b2ee38059a985741fa64282228cea29e9fd54"
+    },
+    {
+      "path": "client/src/puzzles/rebus.js",
+      "sha256": "7bcb5a710fc9f790a80a02ea3622256ccebddebf42e22c76d5381b929c33bb76"
+    },
+    {
+      "path": "client/src/scenes.jsx",
+      "sha256": "5e8a55807b78f21c4418e914c8daf88b5817b41d391455cf706a17053441b9f2"
+    },
+    {
+      "path": "client/src/sounds.js",
+      "sha256": "ae3281c025b12c3dd40dd10f0b0fd442f09159e4703b838e1f3be48b77ff370f"
+    },
+    {
+      "path": "client/src/speech.js",
+      "sha256": "595f9e5cc1b3d34c25ff8f4e47ab22460562db0376d3b09a2e7f24f4f6e9ccb2"
+    },
+    {
+      "path": "client/src/styles.css",
+      "sha256": "a59f5ba09b58ebf01a233ce73b0c33053dbc1cd9cf4a5820068af7f763c5487e"
+    },
+    {
+      "path": "client/src/text.js",
+      "sha256": "cdee8a237fc31c6f33df74bec85b87b56d5b50ce99795002195302c421f07225"
+    },
+    {
+      "path": "client/src/v2/Choices.jsx",
+      "sha256": "cff69e57e8bb08b27b7e2a8459bc72f70d88c6e0d6c286307188dc230d4000d5"
+    },
+    {
+      "path": "client/src/v2/Lesson.jsx",
+      "sha256": "46635c6878491f5146cdab5b4b1d4c7387df5bf9faffa4d417772e7dbe3b22a4"
+    },
+    {
+      "path": "client/src/v2/Play.jsx",
+      "sha256": "d70bbd483d72af62349581aca3aaa9ed3ec06d8d8b1a75b5c6bf2ff08e8fb476"
+    },
+    {
+      "path": "client/src/v2/PosRebus.jsx",
+      "sha256": "a38e476f2055e26247ccee7cbb0fe2ff71912b418574451cd82946d6ce31250b"
+    },
+    {
+      "path": "client/src/v2/ReadAloud.jsx",
+      "sha256": "0eb560d2ee759a3307d2a47bc3a70f209ae48234e7e923d145b52e7d311cabf2"
+    },
+    {
+      "path": "client/src/v2/RebusBook.jsx",
+      "sha256": "21e6cc3dbefb2168f2b31251f77120cfa7af46eeff018a09ac877ef58111951b"
+    },
+    {
+      "path": "client/src/v2/RebusLayout.jsx",
+      "sha256": "0d413397ca837d7bdace3d71620cd9f6cc72ec87ff032944d1e9336fb7e8e614"
+    },
+    {
+      "path": "client/src/v2/SrcLesson.jsx",
+      "sha256": "e0a4d0645988f51317d8adc31b4821fc15bd3777fcbb31b83ae69fb28b8ca48b"
+    },
+    {
+      "path": "client/src/v2/V2App.jsx",
+      "sha256": "086146e4d67ad8ef3ae8017ab27bd8fd561fda63bbdf0fd1b987fa835815db88"
+    },
+    {
+      "path": "client/src/v2/chars.jsx",
+      "sha256": "5472dfc600387ef22444e325b2aaec2a0bfa174ff030faf0c33549d542d26991"
+    },
+    {
+      "path": "client/src/v2/config.js",
+      "sha256": "b8d27540a2488e9c8a8f720f9b80632607c2303b064cde125668e82135d64bb5"
+    },
+    {
+      "path": "client/src/v2/engine.js",
+      "sha256": "15d227f0352de96e74e41dd64f89be7b4665aa94db76c0c231f0b99993c94944"
+    },
+    {
+      "path": "client/src/v2/guide.js",
+      "sha256": "c309e483e3ce32bb092b01fb884b1cfdd23a462ef79fd58a1257937d0619c6fa"
+    },
+    {
+      "path": "client/src/v2/optionSpeech.js",
+      "sha256": "7015181949436578b968ec84427d60b390b2149248add3ea320a3b3571376fc0"
+    },
+    {
+      "path": "client/src/v2/speech.js",
+      "sha256": "b6048956966abedd501d7dda7c00d9ca1976493e95abc0d9b3958ce607fefd08"
+    },
+    {
+      "path": "client/src/v2/srclesson.css",
+      "sha256": "be9d5cd112083c180705c13891893a1f9d1114c0eee291ccc8b23849af663619"
+    },
+    {
+      "path": "client/src/v2/tester.js",
+      "sha256": "3d01a02f6e5c0bfd9fa9a5c9cc5ea56d75fe9d7a5ed2e36fb6297ae073423b74"
+    },
+    {
+      "path": "client/src/v2/v2.css",
+      "sha256": "ddc6abf9dbfd078cf9c2d1ab84d646aa69519eb2ab5dd1d804e52804d8b4e242"
+    },
+    {
+      "path": "client/src/v2/voice.js",
+      "sha256": "35dfb4e9748962d769ae1e6af7bda3cf3809f973bbf3bb59e463e5ca41f695b5"
+    },
+    {
+      "path": "factory/build.sh",
+      "sha256": "f697333310c09f546a7e394138050bd127aa944d1419a1c3aec95e07939f3a97"
+    },
+    {
+      "path": "factory/code_hash.mjs",
+      "sha256": "227dc14af855da62e9e6cecd1e7b9341b495f415bd27b0bccf13dfd2a41bf634"
+    },
+    {
+      "path": "factory/crop_pick.py",
+      "sha256": "6a42750dc90f8b4995c7ada2dd4031105b880458afee58ceec2cc19dc3c88620"
+    },
+    {
+      "path": "factory/gate.mjs",
+      "sha256": "a69c20c2aad6abf163a779c395029c5814932d8432f05c7edc092ee2eac495da"
+    },
+    {
+      "path": "factory/gate_checks.mjs",
+      "sha256": "df03bc2b4c03216df6382312168a98e2c025a02dae85398b294185c494d9dd40"
+    },
+    {
+      "path": "factory/release_gate.sh",
+      "sha256": "00380fc69e7d229782db99677e5b1bd473525ea910e29d73b148ab9c4650163d"
+    },
+    {
+      "path": "factory/run_traps.mjs",
+      "sha256": "422a3376c4f6bd3057467022c02daa377d7066e082c500a6f0f53e9d84da45a5"
+    },
+    {
+      "path": "factory/serve_static.mjs",
+      "sha256": "26b6b399ea07b0e4b43f27b6ab2a8c365f6e991b416a89e0076453ce47513823"
+    },
+    {
+      "path": "factory/test_validator.mjs",
+      "sha256": "efdf9e86b79c6d60e1fb20be9c9307eb24f77ad1125f5c2422aa5df55923f47e"
+    },
+    {
+      "path": "factory/traps/traps.mjs",
+      "sha256": "cbdb9fe99b750fb0fc1c04c00d06d2e67bf28bb25f613aea98ce6636411b99ee"
+    },
+    {
+      "path": "factory/validate.mjs",
+      "sha256": "9d66f261a29f742d1a9d6caddef45dd525eec9560fbe76c2860c853c8839f611"
+    },
+    {
+      "path": "factory/voice.py",
+      "sha256": "8b8b31a1f9744fa61c45fee72513c8fa199ab57856b0c7e2179b4d808d8398b1"
+    },
+    {
+      "path": "package.json",
+      "sha256": "25a2ad08338c2d22501352f9e1ad1f09288f7d6e6604d55e0739fead0d4e7c2d"
+    },
+    {
+      "path": "server/auth.js",
+      "sha256": "d042fa51880cfab9803aa06915745537532feaadbf930881c194e15a2f2671ec"
+    },
+    {
+      "path": "server/index.js",
+      "sha256": "d639294f0effafbb771131e0ef0215e70934bf77b4a08dcec37e33477bc7f1a5"
+    },
+    {
+      "path": "server/lesson.js",
+      "sha256": "fb2334a5d8ac6452c293da874869ad0c59a117cb7519b93c01e6f9421b6ff39e"
+    },
+    {
+      "path": "server/openai.js",
+      "sha256": "9cfc01fa07fc167aab8d62a3930be7fcdc00516817054c86d3b557f8458ab050"
+    },
+    {
+      "path": "server/readcheck.js",
+      "sha256": "b760b9d803ec18b448489f20a0ea7472e30aeedffd2c681ccbfa6c3e7fbcbd48"
+    },
+    {
+      "path": "server/srclessonlog.js",
+      "sha256": "3727efbe25d9d88321f6a6e099de77b85126e3197bacbde56470efc38a8c55f6"
+    },
+    {
+      "path": "server/store.js",
+      "sha256": "114b1eee0f999c88900c5653ede2f1781fc986d557f1605a6115819d9c77feaf"
+    },
+    {
+      "path": "server/v2.js",
+      "sha256": "7af5d8e603a8aca1210d52528f14ee1ad6317563e95421c6dd061073e71a89b9"
+    },
+    {
+      "path": "vite.config.js",
+      "sha256": "7dae9832c64bd08eb3a603764fdff70e09ea295c23f8d3ce7e61f1d464318c97"
+    }
+  ],
+  "dataFiles": [
+    {
+      "path": "client/public/audio/manifest.json",
+      "sha256": "f88d88ec9911159e6b2130fc561581412a8dd471feccf973d81935e435aafebe"
+    },
+    {
+      "path": "client/public/factory/img/smartik-2025-04-1.png",
+      "sha256": "e52f029fcdc5169b848bdecf0c51a25b815ce01b78b73b35fe4106a47d2e1be0"
+    },
+    {
+      "path": "client/public/factory/img/smartik-2025-04-2.png",
+      "sha256": "74faf28e9eda7dd44ee2cdeb62b5ab4d1973276983b0777d6d25d3ac6eaf82a6"
+    },
+    {
+      "path": "client/public/factory/img/smartik-2025-04-3.png",
+      "sha256": "7da77ccd6bd316dfed6fe63e38b47abed2e13d7e3a665289fefba54eb6e43982"
+    },
+    {
+      "path": "client/public/factory/img/smartik-2025-04-4.png",
+      "sha256": "8ce5b8257b7e566528673cd06e170752b84ecae06a58e83b74ddf7e7f63eaab0"
+    },
+    {
+      "path": "client/public/factory/index.json",
+      "sha256": "0e326f8c53bdbca0014c6a7f839f04c3fc24f3ec68d99911cd25b0b2dd51d6e5"
+    },
+    {
+      "path": "client/public/factory/lessons/lesson3.json",
+      "sha256": "46ca8377f889fc89d279d288fa7e17fca0e810331d0ce3c32574c33a175abfb8"
+    }
+  ]
+}
